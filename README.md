@@ -25,8 +25,6 @@ packer-unpacker/
 │   ├── A.txt
 │   ├── B.txt
 │   └── my notes.txt
-├── docs/
-│   └── Packer_Unpacker_Documentation.pdf
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -85,9 +83,7 @@ XOR with a single-byte key is **obfuscation, not encryption**. It is easily brok
 - [ ] Per-file checksums for integrity
 - [ ] Unit tests (JUnit)
 
-## Documentation
 
-Full project documentation (design, code walkthrough, testing) is in [`docs/Packer_Unpacker_Documentation.pdf`](docs/Packer_Unpacker_Documentation.pdf).
 
 ## Author
 
